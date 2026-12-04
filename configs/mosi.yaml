@@ -1,0 +1,41 @@
+base:
+  seed: 1111
+  train_mode: regression
+  n_epochs: 100
+  batch_size: 64
+  num_workers: 0
+  lr: 0.0001
+  bert_lr: 2.0e-05
+  weight_decay: 0.0001
+  task_loss: mse
+  lambda_game: 0.3
+  lambda_coal: 0.2
+  coal_alpha1: 0.5
+  coal_alpha2: 1
+  use_missing: false
+  missing_rate_train_max: 0.9
+  missing_rate_eval_test: 0.5
+  do_validation: true
+dataset:
+  datasetName: mosi
+  dataPath: data/mosi/unaligned_50.pkl
+model:
+  name: hcg-moe
+  feature_extractor:
+    bert_pretrained: bert-base-uncased
+    input_dims:
+    - 768
+    - 20
+    - 5
+    hidden_dims:
+    - 128
+    - 128
+    - 128
+  hcg_moe:
+    dropout: 0.3
+    bert_finetune: true
+    interaction_dim: 128
+    first_order_experts: 2
+    second_order_experts: 3
+    third_order_experts: 2
+    capacity_delta: 0.3
