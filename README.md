@@ -1,6 +1,6 @@
 # HCG-MoE
 
-PyTorch implementation of **HCG-MoE: A Harsanyi Coalition Game Framework for Multimodal Sentiment Analysis** (AAAI 2027).
+[AAAI2027] PyTorch implementation of **HCG-MoE: A Harsanyi Coalition Game Framework for Multimodal Sentiment Analysis**.
 
 ![HCG-MoE framework overview](assets/hcg-moe-framework.png)
 
@@ -42,3 +42,7 @@ HCG-MoE/
   year      = {2027}
 }
 ```
+
+## License
+
+This project is licensed under the [MIT License](LICENSE).
